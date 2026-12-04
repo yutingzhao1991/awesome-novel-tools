@@ -138,6 +138,7 @@
 - [AutoCrit](https://autocrit.com) - 小说专用编辑工具：场景节奏、对话、强动词等针对虚构写作的分析。（校对 / Web / 试用+订阅）
 - [Hemingway Editor](https://hemingwayapp.com) - 简洁的英文可读性检查工具，标出过长句与被动语态（网页版免费）。（校对 / Web+桌面 / 网页免费、桌面 $19.99）
 - [Grammarly](https://www.grammarly.com) - 通用英文语法检查（非小说专用，但广泛使用）。（校对 / 多平台 / 免费层+订阅）
+- [Hypercritica 开篇评读](https://hypercritica.com/free-manuscript-critique) - 为已有的开篇页面提供 AI 行文、结构和校对批注；每天可评读一次，最多 500 词，无需注册。（编辑 / Web / 免费开篇评读工具）
 
 ---
 
