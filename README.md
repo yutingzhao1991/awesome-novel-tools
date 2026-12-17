@@ -52,6 +52,7 @@
 - [笔灵AI写作](https://ibiling.cn) - 综合性中文 AI 写作平台，小说垂直功能较全：大纲、人设、章节续写、文风改写。（AI 生成 / Web / 订阅制）
 - [马良写作（MaliangWriter）](https://maliangwriter.com) - 面向中文网文的多智能体 AI 小说创作平台：三级大纲、知识图谱一致性、长篇连载；提供免费的大纲/人设生成器。（AI 生成 / Web / 免费+付费）
 - [星火网文助手](https://www.sparkx.zone/tools/writerdesk.html) - 科大讯飞 2024 年推出的网文垂直写作助手，专为网文作者设计，支持大纲、人设、章节续写、取名、润色。（AI 生成 / Web / 免费额度为主）
+- [白日梦想家 Story](https://hidaydream.com/) - 中文互动小说创作工具，可自设人物、世界背景和开场，登录后写下主角的行动或对白，由 AI 续写其他人物的反应和后续情节。（AI 续写 / Web+Android / 免费额度+付费轮数包或月卡）
 
 ### AI 写作助手 / 润色
 

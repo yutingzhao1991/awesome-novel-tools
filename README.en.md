@@ -52,6 +52,7 @@ This list collects tools related to novel / fiction writing:
 - [BiLing AI Writing (笔灵AI写作)](https://ibiling.cn) - A comprehensive Chinese AI writing platform with strong fiction features: outlines, character profiles, chapter continuation and style rewriting. (AI generation / Web / Subscription)
 - [MaliangWriter (马良写作)](https://maliangwriter.com) - A multi-agent AI novel platform for Chinese web novels: three-level outlines, knowledge-graph consistency, long-form serialization; free outline/character generators. (AI generation / Web / Free + paid)
 - [Spark Web Novel Assistant (星火网文助手)](https://www.sparkx.zone/tools/writerdesk.html) - iFlytek's web-novel-focused writing assistant (2024), designed for web novel authors: outlines, characters, chapter continuation, naming, polishing. (AI generation / Web / Mostly free)
+- [Hi Daydream Story (白日梦想家)](https://hidaydream.com/) - A Chinese-language interactive fiction tool. Writers can create a cast, setting, and opening scene. After signing in, they write the protagonist’s dialogue or actions and the AI continues the scene. (AI continuation / Web+Android / Free allowance, optional credit packs or monthly passes)
 
 ### AI Writing Assistants / Polishing
 
