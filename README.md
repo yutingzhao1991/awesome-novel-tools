@@ -100,6 +100,7 @@
 
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - 功能强大的长篇小说写作软件标杆：大纲、分章、资料整理、多文档管理。（写作软件 / Win·Mac·iOS / 买断制约 $69）
 - [yWriter](https://www.spacejock.com/yWriter.html) - 免费的 Windows 小说写作软件，按章节/场景组织，自动统计字数。（写作软件 / Windows / 免费）
+- [Quarry](https://thestoryshack.com/writer/novel-writing-software/) - 按章节和场景撰写长篇小说，写作时可在侧栏查阅人物档案。（写作软件 / 网页版 / 免费基础版，可付费升级）
 - [Dabble](https://www.dabblewriter.com) - 跨平台云端小说写作软件，界面简洁，支持大纲、角色与世界观管理。（写作软件 / Web+App / 订阅约 $10–20/月）
 - [Wavemaker](https://wavemaker.cards) - 免费开源的网页版小说规划与写作软件（PWA），全平台可用。（写作软件 / Web / 免费开源）
 - [Squibler](https://www.squibler.io) - 网页版小说写作软件，含 AI 辅助与协作功能。（写作软件 / Web / 订阅）
