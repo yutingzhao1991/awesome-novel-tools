@@ -100,6 +100,7 @@ This list collects tools related to novel / fiction writing:
 
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - The benchmark long-form novel writing app: outlining, chapters, research management, multi-document organization. (Writing software / Win·Mac·iOS / One-time ~$69)
 - [yWriter](https://www.spacejock.com/yWriter.html) - Free Windows novel-writing software organized by chapters/scenes with word count stats. (Writing software / Windows / Free)
+- [Quarry](https://thestoryshack.com/writer/novel-writing-software/) - Draft long fiction by chapter and scene with character profiles beside the text. (Writing software / Web / Freemium)
 - [Dabble](https://www.dabblewriter.com) - Cross-platform cloud novel writing software with clean UI; outlines, characters and worldbuilding. (Writing software / Web+App / Subscription ~$10–20/mo)
 - [Wavemaker](https://wavemaker.cards) - Free, open-source web-based novel planning and writing software (PWA), all platforms. (Writing software / Web / Free, open source)
 - [Squibler](https://www.squibler.io) - Web-based novel writing software with AI assistance and collaboration. (Writing software / Web / Subscription)
